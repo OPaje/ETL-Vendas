@@ -3,7 +3,7 @@ import pandas as pd
 from api_request import buscar_vendas, salvar_vendas, salvar_vendas_invalidas, salvar_vendas_validas
 
 
-df = pd.read_csv('../exercicio_etl_vendas.csv')
+df = pd.read_csv('exercicio_etl_vendas.csv')
 df
 # %%
 salvar_vendas(df.to_dict(orient='records'))
